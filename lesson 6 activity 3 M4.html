@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: monospace;
+            text-align: center;
+        }
+        h1 {
+            margin: 30px 0 10px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+        .one {
+            width: 400px;
+            border: 2px solid blueviolet;
+            padding: 20px;
+        }
+        .three {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 10px;
+            justify-content: center;
+        }
+        label {
+            width: 90px;
+            text-align: right;
+            font-size: 18px;
+        }
+        input {
+            height: 24px;
+            border: 1px solid blueviolet;
+            border-radius: 5px;
+            padding: 5px;
+            font-size: 16px;
+        }
+        button {
+            margin-top: 10px;
+            cursor: pointer;
+            padding: 4px 14px;    
+        }
+        #message {
+            margin-top: 20px;
+            font-size: 25px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <h1>FORM FILL</h1>
+    <hr>
+    <div class="one">
+        <form id="two">
+            <div class="three">
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Name@gmail.com">
+            </div>
+            <div class="three">
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Password">
+            </div>
+            <div class="three">
+                <label>Age</label>
+                <input type="number" id="age" placeholder="12-50">
+            </div>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+    <p id="message"></p>
+    <script src="one.js">
+    </script>
+</body>
+</html>
